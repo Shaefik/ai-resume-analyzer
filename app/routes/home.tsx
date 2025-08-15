@@ -1,4 +1,6 @@
 import type { Route } from "./+types/home";
+import Navbar from "~/Components/Navbar"
+import ResumeCard from "~/Components/ResumeCard";
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -9,6 +11,7 @@ export function meta({}: Route.MetaArgs) {
 
 export default function Home() {
   return <main className="bg-[url('/images/bg-main.svg')] bg-cover">
+      <Navbar/>
    <section className="main-section">
        <div className="page-heading">
            <h1>Track your resume </h1>
@@ -17,6 +20,9 @@ export default function Home() {
 
 
    </section>
+          <div className="resumes-section">
+
+          </div>
 
   </main>
 }
